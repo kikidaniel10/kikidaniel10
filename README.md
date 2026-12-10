@@ -1,70 +1,99 @@
-<!-- Pour l'utiliser : crée un dépôt PUBLIC nommé exactement "kikidaniel10" et colle ce fichier comme README.md -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=DANIEL%20BRYAN%20KIKI&fontSize=62&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Data%20Science%20Enthusiast&descSize=20&descAlignY=60&descColor=ffffff" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00ff9c,50:0f2027,100:0d1117&height=280&section=header&text=DANIEL%20BRYAN%20KIKI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%7B%20Engineer%20in%20the%20making%20%7D%20%E2%80%A2%20Code%20%E2%80%A2%20Data%20%E2%80%A2%20Football&descSize=20&descAlignY=65&descColor=00ff9c" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&height=50&lines=%3E+Full-Stack+Developer;%3E+Data+Science+Enthusiast;%3E+Engineering+Student+%40+NASEY;%3E+Football+midfielder+%26+team+captain+%E2%9A%BD" alt="Typing SVG" />
+<a href="https://github.com/kikidaniel10">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=00FF9C&center=true&vCenter=true&width=720&height=55&lines=Hello+World!+%F0%9F%91%8B+I'm+Daniel;Full-Stack+Developer+%F0%9F%92%BB;Data+Science+Enthusiast+%F0%9F%93%8A;3rd+of+my+Level+3+cohort+%F0%9F%8F%86;Football+midfielder+%26+team+captain+%E2%9A%BD" alt="typing" />
 </a>
 
-![Profile views](https://komarev.com/ghpvc/?username=kikidaniel10&color=00ff9c&style=for-the-badge&label=PROFILE+VIEWS)
+<br/>
+
+![Location](https://img.shields.io/badge/Yaound%C3%A9-Cameroon%20%F0%9F%87%A8%F0%9F%87%B2-00ff9c?style=for-the-badge&labelColor=0d1117)
+![School](https://img.shields.io/badge/NASEY-Computer%20Engineering-00ff9c?style=for-the-badge&labelColor=0d1117)
+![Status](https://img.shields.io/badge/Status-Building%20%26%20Learning-00ff9c?style=for-the-badge&labelColor=0d1117)
+
+![Profile views](https://komarev.com/ghpvc/?username=kikidaniel10&color=00ff9c&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0d1117)
 
 </div>
 
 ---
 
-## `> whoami`
+## 👨‍💻 Who I am
 
-```bash
-$ cat daniel.json
-{
-  "name":     "Daniel Bryan KIKI",
-  "school":   "National Advanced School of Engineering of Yaoundé (NASEY)",
-  "location": "Yaoundé, Cameroon 🇨🇲",
-  "level":    "Computer Engineering, Level 3 (Très Bien)",
-  "focus":    ["Full-Stack Web", "Embedded Systems", "Data Science"],
-  "hobbies":  ["Football", "Running", "Chess", "Reading", "Music"],
-  "status":   "Building, learning, shipping 🚀"
-}
+I'm a **Computer Engineering student** at the National Advanced School of Engineering of Yaoundé (NASEY), Cameroon. I like turning ideas into working software and I'm especially fascinated by what data can tell us when it is collected, cleaned and visualized the right way.
+
+🎯 **What drives me:** a mix of rigorous mathematics and practical engineering. Good code, clear explanations, real impact.
+
+📊 **My main interest:** Data Science, from dashboards that support decisions to models that predict.
+
+🏆 **Academics:** "Très Bien" honors, ranked 3rd in my Level 3 cohort. Top of my class at the GCE Advanced Level (Excellent, 25 points).
+
+👨‍🏫 **I teach too:** I tutor mathematics and physics, which taught me to explain complex ideas simply.
+
+⚽ **Off the keyboard:** I captain my school's football team as a midfielder, and I also enjoy running, chess, reading and music.
+
+🤝 **Giving back:** I'm involved in student associations and a charity, and I'm first-aid trained (Red Cross).
+
+---
+
+## 🧠 Currently
+
+```text
+> learning     : Data Science, Machine Learning
+> building     : web apps, embedded systems, data dashboards
+> improving    : problem solving, algorithms, clean architecture
+> looking for  : internships, research and open-source collaborations
 ```
 
-## `> ls projects/`
+---
 
-| Project | Description | Stack |
-|---|---|---|
-| 🏫 **BrightSchool** | Primary school management system | Next.js, NestJS, PostgreSQL |
-| 🛒 **MyMarket** | E-commerce platform for local shops | Full JavaScript stack |
-| 🌼 **CagPoY** | Airborne pollen monitoring device for Yaoundé | Heltec board, embedded |
-| 🏥 **MRI Scheduling** | Priority-based scheduling with emergency insertion | C |
-| 🎓 **Moodle Web Client** | Web client for courses, assignments and grades | Node.js, Express |
-
-## `> cat skills.txt`
+## 🛠️ Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,java,c,html,css,react,nextjs,nodejs,nestjs,spring,postgres,git,github,linux,vscode&perline=8" alt="skills" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&perline=6" alt="languages" />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,spring&perline=6" alt="frameworks" />
+
+**Databases & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,git,github,linux,vscode,idea&perline=6" alt="tools" />
 
 </div>
 
-## `> git log --stats`
+---
+
+## 📈 GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kikidaniel10&show_icons=true&theme=radical&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kikidaniel10&layout=compact&theme=radical&hide_border=true" alt="top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kikidaniel10&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kikidaniel10&layout=compact&theme=radical&hide_border=true" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com?user=kikidaniel10&theme=radical&hide_border=true" alt="streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kikidaniel10&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph" />
+
 </div>
 
-## `> ./contact.sh`
+---
+
+## 📬 Let's connect
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-ngdani116@gmail.com-00ff9c?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ngdani116@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-kikidaniel10-0f2027?style=for-the-badge&logo=github&logoColor=00ff9c)](https://github.com/kikidaniel10)
+[![Gmail](https://img.shields.io/badge/Gmail-ngdani116%40gmail.com-00ff9c?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ngdani116@gmail.com)
+[![iCloud](https://img.shields.io/badge/iCloud-kikidaniel00%40icloud.com-00ff9c?style=for-the-badge&logo=icloud&logoColor=black)](mailto:kikidaniel00@icloud.com)
+[![GitHub](https://img.shields.io/badge/GitHub-kikidaniel10-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c)](https://github.com/kikidaniel10)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+<br/>
+
+*"Talk is cheap. Show me the code."* — Linus Torvalds
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:00ff9c&height=130&section=footer" width="100%" alt="footer" />
 
 </div>
